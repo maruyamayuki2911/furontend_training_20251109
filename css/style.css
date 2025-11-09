@@ -1,0 +1,1011 @@
+/* === リセットCSS === */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  object-fit: cover;
+  vertical-align: middle;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:visited {
+  color: inherit;
+}
+
+a:link {
+  color: inherit;
+}
+
+/* === 共通設定 === */
+body {
+  font-family: "YuMincho", "Hiragino Mincho ProN", "Yu Mincho", "MS PMincho", serif;
+}
+
+:root {
+  --primary-bg-color: #1B2E5E;
+  --secondary-bg-color: #86693d;
+  --text-shadow:
+    2px 2px 0 #fff,
+    2px 2px 0 #fff,
+    2px 2px 0 #fff,
+    2px 2px 0 #fff;
+}
+
+/* ハンバーガーメニュー */
+.hamburger {
+  display: grid;
+  place-items: center;
+  position: fixed;
+  top: 5px;
+  right: 5px;
+  background-color: var(--primary-bg-color);
+  width: 41px;
+  height: 41px;
+  z-index: 1000;
+}
+
+.hamburger-bar {
+  width: 80%;
+  height: 1px;
+  background-color: #fff;
+  transition: transform 0.2s ease;
+}
+
+.hamburger.is-active .hamburger-bar--top {
+  transform: translateY(14px) rotate(45deg)
+}
+
+.hamburger.is-active .hamburger-bar--middle {
+  opacity: 0;
+}
+
+.hamburger.is-active .hamburger-bar--bottom {
+  transform: translateY(-14px) rotate(-45deg)
+}
+
+/* オーダフォームセクション */
+.order-order-btn {
+  padding: 15px 0;
+  font-size: 1.5rem;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  background-color: var(--primary-bg-color);
+  font-family: "YuMincho", "Hiragino Mincho ProN", "Yu Mincho", "MS PMincho", serif;
+}
+
+/* PC */
+@media screen and (min-width:948px) {
+
+  /* ヘッダー */
+  .header {
+    position: fixed;
+    top: -50px;
+    width: 100%;
+    height: 50px;
+    transition: 0.4s ease;
+    z-index: 100;
+    background-color: #fff;
+  }
+
+  .header.is-active {
+    transform: translateY(50px);
+  }
+
+  .header__nav {
+    height: 100%;
+  }
+
+  .header__list {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100%;
+    padding: 0 40px;
+  }
+
+  .header__list-item a:hover {
+    color: var(--primary-bg-color);
+  }
+
+  .header__link {
+    font-size: 20px;
+    font-weight: bold;
+  }
+
+  /* ヒーロー */
+  .hero {
+    position: relative;
+    height: 600px;
+    background: url(../img/bgimg_blueSky.jpg) center/cover no-repeat;
+    border-bottom-left-radius: 300px 40px;
+    border-bottom-right-radius: 300px 40px;
+  }
+
+  .hero__msg {
+    position: absolute;
+    top: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    writing-mode: vertical-rl;
+    text-shadow: var(--text-shadow);
+  }
+
+  .hero-img {
+    width: 25%;
+    max-width: 300px;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+  }
+
+  .hero__img--tenmusu {
+    position: absolute;
+    left: 10%;
+    top: 480px;
+  }
+
+  .hero__img--sisitomiso {
+    position: absolute;
+    top: 530px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .hero__img--salt {
+    position: absolute;
+    top: 480px;
+    right: 10%;
+  }
+
+  .hero__img--logo {
+    width: 100%;
+    margin-top: 17%;
+  }
+
+  /* orderセクション */
+  .order__container {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    max-width: 990px;
+    margin: 30px auto;
+    padding: 10px 30px;
+    background-color: var(--primary-bg-color);
+  }
+
+  .order__box--primary,
+  .order__box--secondary {
+    width: 100%;
+  }
+
+  .order__img {
+    width: 100%;
+  }
+
+  .order__box--secondary {
+    position: relative;
+    padding: 10px;
+    background-color: var(--secondary-bg-color);
+  }
+
+  .order__msg--primary {
+    position: absolute;
+    top: 5%;
+    left: 30px;
+    font-size: 60px;
+    font-weight: bold;
+    text-shadow: var(--text-shadow);
+  }
+
+  .order__msg--secondary {
+    padding: 0 0 0 20px;
+    color: #fff;
+    font-size: 45px;
+    font-weight: bold;
+  }
+
+  .order__btn-wrap {
+    display: flex;
+    justify-content: center;
+  }
+
+  .order__btn--pc {
+    width: 80%;
+    max-width: 990px;
+    margin: 30px 0;
+  }
+
+  .order__btn--sp {
+    display: none;
+  }
+
+  .order__form-wrap {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(14, 13, 13, 0.5);
+    z-index: 2000;
+  }
+
+  .order__form-wrap.is-active {
+    display: block;
+  }
+
+  .order__form-wrap.blur {
+    background-color: rgba(14, 13, 13, 0.5);
+  }
+
+  .order__form {
+    position: relative;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    gap: 20px;
+    transform: translate(-50%, -50%);
+    width: 60%;
+    background-color: #fff;
+    font-size: 16px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px 2px rgba(8, 8, 8, 0.5);
+    z-index: 3000;
+  }
+
+  .order__close-btn {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    display: grid;
+    place-items: center;
+    width: 41px;
+    height: 41px;
+  }
+
+  .close-lines {
+    width: 50%;
+    height: 1px;
+    background-color: #272626;
+  }
+
+  .close-lines.first {
+    transform: translateY(10px) rotate(45deg);
+  }
+
+  .close-lines.second {
+    transform: translateY(-10px) rotate(-45deg);
+  }
+
+  .order__user-info,
+  .order__user-address,
+  .order__order-details {
+    display: grid;
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  .order__form legend {
+    font-weight: bold;
+  }
+
+  .order__user-info label,
+  .order__user-address label {
+    display: flex;
+    justify-content: space-between;
+    margin: 5px;
+    line-height: 15px;
+    height: 30px;
+  }
+
+  .order__user-info input,
+  .order__user-address input {
+    width: 70%;
+    border: 1px solid #919090;
+    border-radius: 5px;
+  }
+
+  .order__user-address select {
+    border: 1px solid #919090;
+    border-radius: 5px;
+    font-family: "YuMincho", "Hiragino Mincho ProN", "Yu Mincho", "MS PMincho", serif;
+  }
+
+  .order__order-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 40px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+
+  .order__order-details label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .order__order-details input {
+    width: 50px;
+    text-align: right;
+    margin-left: auto;
+    padding: 4px;
+    border: 1px solid #919090;
+    border-radius: 5px;
+  }
+
+  /* こだわりセクション */
+  .commitment__section {
+    margin: 30px 0;
+    background: url(../img/bgimg_ine.jpg) center/cover no-repeat;
+    text-align: center;
+  }
+
+  .commitment {
+    position: relative;
+  }
+
+  .commitment.blur {
+    background-color: rgba(248, 243, 243, 60%);
+  }
+
+  .commitment__title {
+    font-size: 54px;
+  }
+
+  .commitment__msg {
+    padding: 0 0 30px 0;
+    font-size: 20px;
+  }
+
+  .commitment__img--salt {
+    position: absolute;
+    top: 200px;
+    left: 80%;
+    width: 20%;
+    border-radius: 50%;
+  }
+
+  /* キャンペーンセクション */
+  .campaign__section {
+    gap: 20px;
+    margin: 100px 0 0 0;
+  }
+
+  .campaign {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .campaign__img--takana {
+    width: 30%;
+    max-width: 300px;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+  }
+
+  .campaign__msg-outer-box {
+    max-width: 960px;
+    max-height: 290px;
+    padding: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: var(--primary-bg-color);
+    border-radius: 10px;
+  }
+
+  .campaign__msg-inner-box {
+    height: 100%;
+    padding: 20px 10px;
+    border-radius: 10px;
+    background-color: #fff;
+  }
+
+  .campaign__msg--primary {
+    font-size: 28px;
+  }
+
+  .campaign__msg--secondary {
+    font-size: 32px;
+    font-weight: bold;
+  }
+
+  .campaign__msg--secondary>.highlight {
+    background: linear-gradient(transparent 50%, #FBFF0D 60%);
+  }
+
+  .campaign__msg--secondary>.coupon {
+    color: #B3000C;
+  }
+
+  .campaign__link-box {
+    display: flex;
+    justify-content: center;
+    padding: 30px 0;
+  }
+
+  .campaign__X-link {
+    width: 20%;
+  }
+
+  /* お問い合わせセクション */
+  .contact-section {
+    background-color: var(--secondary-bg-color);
+    color: #fff;
+  }
+
+  .contact {
+    padding-top: 20px;
+    border-top: 10px solid var(--primary-bg-color);
+  }
+
+  .contact-title {
+    text-align: center;
+    font-size: 40px;
+  }
+
+  .contact__form {
+    display: flex;
+    flex-direction: column;
+    padding: 0 25%;
+  }
+
+  .contact__form>label {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    font-size: 24px;
+    color: #fff;
+  }
+
+  .contact__form [for="name"]::before,
+  .contact__form [for="email"]::before,
+  .contact__form [for="message"]::before {
+    content: "*";
+    width: 1px;
+    position: absolute;
+    color: #B3000C;
+    position: absolute;
+  }
+
+  .contact__form [for="name"]::before {
+    left: 75px;
+  }
+
+  .contact__form [for="email"]::before {
+    left: 165px;
+  }
+
+  .contact__form [for="message"]::before {
+    left: 195px;
+  }
+
+  .contact__form input,
+  .contact__form textarea {
+    width: 50%;
+    border-radius: 5px;
+  }
+
+  .contact__form textarea {
+    height: 50px;
+  }
+
+  .access {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+    background-color: var(--secondary-bg-color);
+  }
+
+  .access__map {
+    width: 50%;
+    height: 300px;
+  }
+
+  .access__store-info {
+    font-size: 24px;
+  }
+
+  /* フッター */
+  .footer {
+    position: relative;
+    color: #fff;
+    background-color: var(--secondary-bg-color);
+  }
+
+  .footer__nav {
+    padding: 5px;
+  }
+
+  .footer__list {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    font-size: 32px;
+  }
+
+  .copylight {
+    display: block;
+    text-align: center;
+    font-size: 24px;
+  }
+
+  .footer__top-btn {
+    padding: 5px;
+    background-color: var(--primary-bg-color);
+    position: absolute;
+    bottom: 20px;
+    left: 85%;
+  }
+}
+
+
+/* SP */
+@media screen and (max-width:947px) {
+  img {
+    width: 100%;
+  }
+
+  /* ヘッダー */
+  .header {
+    position: fixed;
+    top: -950px;
+    left: 0px;
+    width: 100%;
+    height: auto;
+    transition: 0.4s ease;
+    z-index: 400;
+    background-color: #fff;
+  }
+
+  .header.is-active {
+    display: block;
+    transform: translateY(950px);
+  }
+
+  .header__nav {
+    height: 100%;
+  }
+
+  .header__list {
+    display: grid;
+    place-items: center;
+    gap: 10px;
+    height: 100%;
+    padding: 20px 0;
+  }
+
+  .header__list-item {
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #888787;
+  }
+
+  .header__list .no-border {
+    border: none;
+  }
+
+  .header__link {
+    font-size: 20px;
+    font-weight: bold;
+  }
+
+
+  /* ヒーローセクション */
+  .hero {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    background: url(../img/bgimg_blueSky.jpg) center/cover no-repeat;
+    border-bottom-left-radius: 300px 40px;
+    border-bottom-right-radius: 300px 40px;
+  }
+
+  .hero__msg,
+  .hero-img {
+    display: none;
+  }
+
+  .hero__img--logo {
+    position: absolute;
+    top: 100px;
+    z-index: 100;
+  }
+
+  /* オーダーセクション */
+  .order-section {
+    padding: 10px;
+  }
+
+  .order__box--primary,
+  .order__box--secondary {
+    margin: 20px 0;
+  }
+
+  .order__box--secondary {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 10px;
+    background-color: var(--secondary-bg-color);
+  }
+
+  .order__img--salt {
+    height: 250px;
+  }
+
+  .order__msg--primary {
+    position: absolute;
+    top: 30%;
+    font-size: 30px;
+    text-shadow: var(--text-shadow);
+  }
+
+  .order__msg--secondary {
+    color: #fff;
+    font-size: 26px;
+    font-weight: bold;
+  }
+
+  .order__btn-wrap {
+    margin: 20px 40px;
+  }
+
+  .order__btn--pc {
+    display: none;
+  }
+
+  .order__btn--sp {
+    display: block;
+  }
+
+  .order__form-wrap {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(14, 13, 13, 0.5);
+    z-index: 2000;
+  }
+
+  .order__form-wrap.is-active {
+    display: block;
+  }
+
+  .order__form-wrap.blur {
+    background-color: rgba(14, 13, 13, 0.5);
+  }
+
+  .order__form {
+    position: relative;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    gap: 20px;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    background-color: #fff;
+    font-size: 16px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px 2px rgba(8, 8, 8, 0.5);
+    z-index: 3000;
+    height: 90%;
+    overflow: auto;
+  }
+
+  .order__close-btn {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    display: grid;
+    place-items: center;
+    width: 41px;
+    height: 41px;
+  }
+
+  .close-lines {
+    width: 50%;
+    height: 1px;
+    background-color: #272626;
+  }
+
+  .close-lines.first {
+    transform: translateY(10px) rotate(45deg);
+  }
+
+  .close-lines.second {
+    transform: translateY(-10px) rotate(-45deg);
+  }
+
+  .order__user-info,
+  .order__user-address,
+  .order__order-details {
+    display: grid;
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  .order__form legend {
+    font-weight: bold;
+  }
+
+  .order__user-info label,
+  .order__user-address label {
+    display: grid;
+    margin: 5px;
+  }
+
+  .order__user-info input,
+  .order__user-address input {
+    padding: 10px 0;
+    border: 1px solid #919090;
+    border-radius: 5px;
+  }
+
+  .order__user-address select {
+    padding: 10px 0;
+    border: 1px solid #919090;
+    border-radius: 5px;
+    font-family: "YuMincho", "Hiragino Mincho ProN", "Yu Mincho", "MS PMincho", serif;
+  }
+
+  .order__order-details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px 40px;
+  }
+
+  .order__order-details label {
+    text-align: center;
+  }
+
+  .order__order-details input {
+    width: 50px;
+    padding: 20px;
+    margin-right: 5px;
+    border: 1px solid #919090;
+    border-radius: 5px;
+  }
+
+  /* こだわりセクション */
+  .commitment__section {
+    position: relative;
+    height: 100px;
+    margin: 30px 0;
+    background: url(../img/bgimg_ine.jpg) center/cover no-repeat;
+  }
+
+  .commitment {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    position: relative;
+  }
+
+  .commitment.blur {
+    position: absolute;
+    top: 0;
+    background-color: rgba(248, 243, 243, 60%);
+  }
+
+  .commitment__title {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 40px;
+  }
+
+  .commitment__msg {
+    margin-top: 100px;
+    padding: 20px 20px;
+    font-size: 20px;
+  }
+
+  .commitment__img--salt {
+    width: 50%;
+    max-width: 500px;
+    padding: 0 10px;
+    border-radius: 50%;
+  }
+
+  /* キャンペーンセクション */
+  .campaign__section {
+    margin-top: 550px;
+  }
+
+  .campaign {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .campaign__img--takana {
+    display: none;
+  }
+
+  .campaign__msg-outer-box {
+    width: 100%;
+    margin: 10px 10px;
+    padding: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: var(--primary-bg-color);
+    border-radius: 10px;
+  }
+
+  .campaign__msg-inner-box {
+    height: 100%;
+    padding: 20px 40px;
+    border-radius: 10px;
+    background-color: #fff;
+  }
+
+  .campaign__msg--primary {
+    font-size: 16px;
+  }
+
+  .campaign__msg--secondary {
+    font-size: 20px;
+    font-weight: bold;
+  }
+
+  .campaign__msg--secondary>.highlight {
+    background: linear-gradient(transparent 50%, #FBFF0D 60%);
+  }
+
+  .campaign__msg--secondary>.coupon {
+    color: #B3000C;
+  }
+
+  .campaign__link-box {
+    display: flex;
+    justify-content: center;
+    padding: 30px 0;
+  }
+
+  .campaign__X-link {
+    width: 40%;
+  }
+
+  /* お問い合わせセクション */
+  .contact-section {
+    background-color: var(--secondary-bg-color);
+    color: #fff;
+  }
+
+  .contact {
+    padding-top: 20px;
+    border-top: 10px solid var(--primary-bg-color);
+  }
+
+  .contact-title {
+    text-align: center;
+    font-size: 40px;
+  }
+
+  .contact__form {
+    display: flex;
+    flex-direction: column;
+    padding: 0 25%;
+  }
+
+  .contact__form>label {
+    position: relative;
+    display: grid;
+    font-size: 24px;
+    color: #fff;
+  }
+
+
+  .contact__form [for="name"]::before,
+  .contact__form [for="email"]::before,
+  .contact__form [for="message"]::before {
+    content: "*";
+    width: 1px;
+    position: absolute;
+    color: #B3000C;
+    position: absolute;
+  }
+
+  .contact__form [for="name"]::before {
+    left: 75px;
+  }
+
+  .contact__form [for="email"]::before {
+    left: 165px;
+  }
+
+  .contact__form [for="message"]::before {
+    left: 195px;
+  }
+
+  .contact__form input,
+  .contact__form textarea {
+    width: 100%;
+    padding: 10px 0;
+    border-radius: 5px;
+  }
+
+  .contact__form textarea {
+    height: 50px;
+  }
+
+  .access {
+    display: grid;
+    place-items: center;
+    gap: 20px;
+    padding: 30px;
+    background-color: var(--secondary-bg-color);
+  }
+
+  .access__map {
+    width: 70%;
+  }
+
+  .access__store-info {
+    font-size: 24px;
+  }
+
+  /* フッター */
+  .footer {
+    position: relative;
+    color: #fff;
+    background-color: var(--secondary-bg-color);
+  }
+
+  .footer__nav {
+    padding: 5px;
+  }
+
+  .footer__list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    font-size: 22px;
+  }
+
+  .copylight {
+    display: block;
+    text-align: center;
+    font-size: 16px;
+  }
+
+  .footer__top-btn {
+    padding: 5px;
+    background-color: var(--primary-bg-color);
+    position: absolute;
+    bottom: 1px;
+    right: 5px;
+    font-size: 80%;
+  }
+
+}

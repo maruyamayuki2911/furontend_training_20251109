@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>フロントエンド初級｜卒業課題</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+  <header id="header" class="header">
+    <nav class="header__nav">
+      <ul class="header__list">
+        <li class="header__list-item"><a class="header__link" href="#">TOP</a></li>
+        <li class="header__list-item"><a class="header__link" href="#commitment">こだわり</a></li>
+        <li class="header__list-item"><a class="header__link" href="#campaign">キャンペーン</a></li>
+        <li class="header__list-item"><a class="header__link" href="#contact">お問い合わせ</a></li>
+        <li class="header__list-item no-border"><a class="header__link" href="#access">店舗情報</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div id="hamburgerBtn" class="hamburger">
+    <span class="hamburger-bar hamburger-bar--top"></span>
+    <span class="hamburger-bar hamburger-bar--middle"></span>
+    <span class="hamburger-bar hamburger-bar--bottom"></span>
+  </div>
+
+  <main class="main">
+    <section id="hero">
+      <div class="hero">
+        <h2 class="hero__msg">遠い昔から親しまれ続ける<br>日本の伝統料理「おにぎり」<br>丹精込めて作りました。</h2>
+        <img class="hero-img hero__img--tenmusu" src="img/img_tenMusu.jpg" alt="天むすおにぎり">
+        <img class="hero-img hero__img--sisitomiso" src="./img/img_sisitoMIso.jpg" alt="獅子唐味噌おにぎり">
+        <img class="hero-img hero__img--salt" src="./img/img_salt01.jpg" alt="塩おにぎり">
+      </div>
+      <img class="hero__img--logo" src="./img/logo.png" alt="おにぎり屋 ひとにぎり">
+    </section>
+
+    <section id="order" class="order-section">
+      <div class="order__container">
+        <div class="order__box--primary">
+          <img class="order__img order__img--asariyaki" src="./img/img_asariYaki.png" alt="あさり焼きおにぎり">
+        </div>
+        <figure class="order__box--secondary">
+          <img class="order__img order__img--salt" src="./img/img_salt01.jpg" alt="塩おにぎり">
+          <figcaption class="order__msg--primary">並ばずに<br>受け取れます！</figcaption>
+          <figcaption class="order__msg--secondary">モバイルオーダー<br>はじめました</figcaption>
+        </figure>
+      </div>
+
+      <div class="order__btn-wrap">
+        <img id="orderBtnPc" class="order__btn--pc" src="./img/cta_btn_pc.png" alt="ご注文ボタン">
+        <img id="orderBtnSp" class="order__btn--sp" src="./img/cta_btn_sp.png" alt="ご注文ボタン">
+      </div>
+
+      <div id="order__form-wrap" class="order__form-wrap blur">
+        <div class="order__form">
+          <div id="closeBtn" class="order__close-btn">
+            <span class="close-lines first"></span>
+            <span class="close-lines second"></span>
+          </div>
+          <fieldset class="order__user-info">
+            <legend>お客様情報</legend>
+            <label for="email">メールアドレス<input type="email" name="email"></label>
+            <label for="name">お名前<input type="name" name="name"></label>
+            <label for="tel">電話番号<input type="tel" name="tel"></label>
+          </fieldset>
+
+          <fieldset class="order__user-address">
+            <legend>住所</legend>
+            <label for="post-code">郵便番号<input type="text" name="post-code"></label>
+            <label for="prefectures">都道府県
+              <select name="prefectures">
+                <option value="" selected>選択してください</option>
+                <option value="北海道">北海道</option>
+                <option value="青森県">青森県</option>
+                <option value="岩手県">岩手県</option>
+                <option value="宮城県">宮城県</option>
+                <option value="秋田県">秋田県</option>
+                <option value="山形県">山形県</option>
+                <option value="福島県">福島県</option>
+                <option value="茨城県">茨城県</option>
+                <option value="栃木県">栃木県</option>
+                <option value="群馬県">群馬県</option>
+                <option value="埼玉県">埼玉県</option>
+                <option value="千葉県">千葉県</option>
+                <option value="東京都">東京都</option>
+                <option value="神奈川県">神奈川県</option>
+                <option value="新潟県">新潟県</option>
+                <option value="富山県">富山県</option>
+                <option value="石川県">石川県</option>
+                <option value="福井県">福井県</option>
+                <option value="山梨県">山梨県</option>
+                <option value="長野県">長野県</option>
+                <option value="岐阜県">岐阜県</option>
+                <option value="静岡県">静岡県</option>
+                <option value="愛知県">愛知県</option>
+                <option value="三重県">三重県</option>
+                <option value="滋賀県">滋賀県</option>
+                <option value="京都府">京都府</option>
+                <option value="大阪府">大阪府</option>
+                <option value="兵庫県">兵庫県</option>
+                <option value="奈良県">奈良県</option>
+                <option value="和歌山県">和歌山県</option>
+                <option value="鳥取県">鳥取県</option>
+                <option value="島根県">島根県</option>
+                <option value="岡山県">岡山県</option>
+                <option value="広島県">広島県</option>
+                <option value="山口県">山口県</option>
+                <option value="徳島県">徳島県</option>
+                <option value="香川県">香川県</option>
+                <option value="愛媛県">愛媛県</option>
+                <option value="高知県">高知県</option>
+                <option value="福岡県">福岡県</option>
+                <option value="佐賀県">佐賀県</option>
+                <option value="長崎県">長崎県</option>
+                <option value="熊本県">熊本県</option>
+                <option value="大分県">大分県</option>
+                <option value="宮崎県">宮崎県</option>
+                <option value="鹿児島県">鹿児島県</option>
+                <option value="沖縄県">沖縄県</option>
+              </select>
+            </label>
+            <label for="municipalities">市区町村<input type="text" name="municipalities"></label>
+            <label for="street-address">番地<input type="text" name="street-address"></label>
+            <label for="building-info">建物名・部屋番号<input type="text" name="building-info"></label>
+          </fieldset>
+
+          <fieldset class="order__order-details">
+            <legend>注文内容</legend>
+            <label for="salt">塩むすび<br><input type="text" name="salt">個</label>
+            <label for="miso">焼きおにぎり(みそ)<br><input type="text" name="miso">個</label>
+            <label for="asari">焼きおにぎり(あさり)<br><input type="text" name="asari">個</label>
+            <label for="sisito">焼きおにぎり(ししとう)<br><input type="text" name="sisito">個</label>
+          </fieldset>
+
+          <button class="order-order-btn">注文送信</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="commitment" class="commitment__section">
+      <div class="commitment blur">
+        <h2 class="commitment__title">こだわり</h2>
+        <p class="commitment__msg">
+          お母さんやお父さんが握ってくれたおにぎり<br>
+          思い出してみると、何か特別なことをしているわけでなないのに、<br>
+          何故だか美味しいと感じた思い出はありませんか？<br>
+          <br>
+          ひとにぎりでは、そんな大切な誰かが作ってくれたおにぎりを、<br>
+          再現できるように手作りにこだわっています。
+        </p>
+        <img class="commitment__img--salt" src="./img/img_salt02.jpg" alt="塩おにぎり">
+      </div>
+    </section>
+
+    <section id="campaign" class="campaign__section">
+      <div class="campaign">
+        <img class="campaign__img--takana" src="./img/img_takana.jpg" alt="高菜おにぎり">
+        <div class="campaign__msg-outer-box">
+          <div class="campaign__msg-inner-box">
+            <p class="campaign__msg--primary">ただいま公式Xにて</p>
+            <p class="campaign__msg--secondary">
+              <span class="highlight">該当ポストのリポスト＆フォローで</span><br>
+              <span class="coupon">100円割引クーポン</span>が当たる<br>キャンペーン実施中！！
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="campaign__link-box">
+        <img class="campaign__X-link" src="./img/x_icon.png" alt="Xリンク">
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="contact">
+        <h2 class="contact-title">お問い合わせ</h2>
+        <form action="https://#########" class="contact__form" method="POST">
+          <label for="name">お名前
+            <input type="text" name="name" placeholder="名前を入力">
+          </label>
+          <label for="email">メールアドレス
+            <input type="email" name="email" placeholder="メールアドレスを入力">
+          </label>
+          <label for="tel">電話番号
+            <input type="tel" placeholder="電話番号を入力（任意）">
+          </label>
+          <label for="message">お問い合わせ内容
+            <textarea name="message" placeholder="お問い合わせ内容をご記入ください"></textarea>
+          </label>
+        </form>
+      </div>
+
+      <div id="access" class="access">
+        <iframe class="access__map"
+          src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d6481.9247111988!2d139.7318659!3d35.6779289!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188c7dd5928b1f%3A0x7817b82a0d541edd!2z44Kq44OW44K444Kn44Kv44OG44Kj44OW44Kz44O844OJ!5e0!3m2!1sja!2sjp!4v1762577689227!5m2!1sja!2sjp"
+          width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="access__store-info">
+          <p class="access__store-name">おにぎり屋 ひとにぎり</p>
+          <p class="access__post-code">〒０００－００００</p>
+          <p class="access__adress">東京都〇〇区〇〇１－２－３</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer" class="footer">
+    <nav class="footer__nav">
+      <ul class="footer__list">
+        <li class="footer__list-item">企業情報</li>
+        <li class="footer__list-item">採用情報</li>
+        <li class="footer__list-item">当店へのお問い合わせ</li>
+      </ul>
+    </nav>
+
+    <small class="copylight">&copy;Hitonigiri Co.Ltd 20XX</small>
+
+    <a href="#" id="topBtn" class="footer__top-btn">ページTOPへ</a>
+  </footer>
+</body>
+<script src="./js/script.js"></script>
+
+</html>
