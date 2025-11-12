@@ -149,6 +149,8 @@ body {
     transform: translateX(-50%);
     writing-mode: vertical-rl;
     text-shadow: var(--text-shadow);
+    font-size: 32px;
+    font-weight: bold;
   }
 
   .hero-img {
