@@ -855,6 +855,8 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
+    max-width: 500px;
+    margin: 0 auto;
   }
 
   .campaign__img--takana {
@@ -968,15 +970,14 @@ body {
   }
 
   .access {
-    display: grid;
-    place-items: center;
-    gap: 20px;
-    padding: 30px;
+    display: block;
+    margin: 0 auto;
+    padding: 30px 25%;
     background-color: var(--secondary-bg-color);
   }
 
   .access__map {
-    width: 70%;
+    width: 100%;
   }
 
   .access__store-info {
